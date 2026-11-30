@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.69.3"
+  },
+  "ReportID": "01a22eb6-74c3-7af2-9cd3-b4397cdc13dd",
+  "CreatedAt": "2026-11-30T23:07:19.107718313Z",
+  "ArtifactName": "/tmp/extracted-deps",
+  "ArtifactType": "filesystem"
+}
